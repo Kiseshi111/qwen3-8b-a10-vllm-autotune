@@ -1,0 +1,36 @@
+{"id": "arith_01", "category": "arithmetic", "label": "bf16_nonthink", "content": "27", "latency_s": 0.098, "pass": true, "exact": true}
+{"id": "arith_02", "category": "arithmetic", "label": "bf16_nonthink", "content": "323", "latency_s": 0.15, "pass": true, "exact": true}
+{"id": "arith_03", "category": "arithmetic", "label": "bf16_nonthink", "content": "12", "latency_s": 0.121, "pass": true, "exact": true}
+{"id": "arith_04", "category": "arithmetic", "label": "bf16_nonthink", "content": "963", "latency_s": 0.151, "pass": true, "exact": true}
+{"id": "arith_05", "category": "arithmetic", "label": "bf16_nonthink", "content": "512", "latency_s": 0.15, "pass": true, "exact": true}
+{"id": "logic_01", "category": "logic", "label": "bf16_nonthink", "content": "是。", "latency_s": 0.123, "pass": true, "exact": false}
+{"id": "logic_02", "category": "logic", "label": "bf16_nonthink", "content": "30", "latency_s": 0.133, "pass": false, "exact": false}
+{"id": "logic_03", "category": "logic", "label": "bf16_nonthink", "content": "F", "latency_s": 0.092, "pass": false, "exact": false}
+{"id": "instr_01", "category": "instruction", "label": "bf16_nonthink", "content": "蓝色", "latency_s": 0.091, "pass": true, "exact": true}
+{"id": "instr_02", "category": "instruction", "label": "bf16_nonthink", "content": "White", "latency_s": 0.094, "pass": true, "exact": true}
+{"id": "instr_03", "category": "instruction", "label": "bf16_nonthink", "content": "首都=北京", "latency_s": 0.15, "pass": true, "exact": true}
+{"id": "instr_04", "category": "instruction", "label": "bf16_nonthink", "content": "hello", "latency_s": 0.091, "pass": true, "exact": true}
+{"id": "instr_05", "category": "instruction", "label": "bf16_nonthink", "content": "{\"name\": \"Alice\", \"age\": 30}", "latency_s": 0.447, "pass": true, "exact": true}
+{"id": "instr_06", "category": "instruction", "label": "bf16_nonthink", "content": "{\"name\": \"Bob\", \"age\": 25}", "latency_s": 0.447, "pass": true, "exact": true}
+{"id": "json_01", "category": "json", "label": "bf16_nonthink", "content": "{\"city\": \"Shanghai\"}", "latency_s": 0.267, "pass": true, "exact": true}
+{"id": "json_02", "category": "json", "label": "bf16_nonthink", "content": "{\"ok\":true}", "latency_s": 0.209, "pass": true, "exact": true}
+{"id": "json_03", "category": "json", "label": "bf16_nonthink", "content": "[1, 2]", "latency_s": 0.241, "pass": true, "exact": true}
+{"id": "json_04", "category": "json", "label": "bf16_nonthink", "content": "{\"items\": [3, 4, 5]}", "latency_s": 0.416, "pass": true, "exact": true}
+{"id": "fact_01", "category": "fact", "label": "bf16_nonthink", "content": "365", "latency_s": 0.151, "pass": true, "exact": true}
+{"id": "fact_02", "category": "fact", "label": "bf16_nonthink", "content": "H₂O", "latency_s": 0.151, "pass": true, "exact": true}
+{"id": "fact_03", "category": "fact", "label": "bf16_nonthink", "content": "法国", "latency_s": 0.093, "pass": true, "exact": true}
+{"id": "code_01", "category": "code", "label": "bf16_nonthink", "content": "print(42)", "latency_s": 0.211, "pass": true, "exact": true}
+{"id": "code_02", "category": "code", "label": "bf16_nonthink", "content": "3", "latency_s": 0.092, "pass": true, "exact": true}
+{"id": "code_03", "category": "code", "label": "bf16_nonthink", "content": "256", "latency_s": 0.15, "pass": false, "exact": false}
+{"id": "arith_06", "category": "arithmetic", "label": "bf16_nonthink", "content": "20", "latency_s": 0.122, "pass": true, "exact": true}
+{"id": "arith_07", "category": "arithmetic", "label": "bf16_nonthink", "content": "1024", "latency_s": 0.18, "pass": true, "exact": true}
+{"id": "logic_04", "category": "logic", "label": "bf16_nonthink", "content": "假", "latency_s": 0.092, "pass": true, "exact": true}
+{"id": "instr_07", "category": "instruction", "label": "bf16_nonthink", "content": "太平洋", "latency_s": 0.094, "pass": true, "exact": true}
+{"id": "instr_08", "category": "instruction", "label": "bf16_nonthink", "content": "你好！", "latency_s": 0.122, "pass": true, "exact": false}
+{"id": "json_05", "category": "json", "label": "bf16_nonthink", "content": "{\"status\": \"ok\", \"code\": 200}", "latency_s": 0.474, "pass": true, "exact": true}
+{"id": "fact_04", "category": "fact", "label": "bf16_nonthink", "content": "1948", "latency_s": 0.182, "pass": true, "exact": true}
+{"id": "code_04", "category": "code", "label": "bf16_nonthink", "content": "SELECT", "latency_s": 0.092, "pass": true, "exact": true}
+{"id": "arith_08", "category": "arithmetic", "label": "bf16_nonthink", "content": "100", "latency_s": 0.152, "pass": true, "exact": true}
+{"id": "logic_05", "category": "logic", "label": "bf16_nonthink", "content": "CN", "latency_s": 0.092, "pass": true, "exact": true}
+{"id": "instr_09", "category": "instruction", "label": "bf16_nonthink", "content": "2024 2024", "latency_s": 0.329, "pass": true, "exact": true}
+{"id": "json_06", "category": "json", "label": "bf16_nonthink", "content": "{\"email\": \"test@example.com\"}", "latency_s": 0.297, "pass": true, "exact": true}

@@ -1,0 +1,36 @@
+{"id": "arith_01", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：12 + 15 = ?"}], "expected": "27", "checker": "contains_number"}
+{"id": "arith_02", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答最终数字：17 乘以 19 等于多少？"}], "expected": "323", "checker": "contains_number"}
+{"id": "arith_03", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：144 除以 12"}], "expected": "12", "checker": "contains_number"}
+{"id": "arith_04", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：1000 - 37"}], "expected": "963", "checker": "contains_number"}
+{"id": "arith_05", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：8 的立方是多少？"}], "expected": "512", "checker": "contains_number"}
+{"id": "logic_01", "category": "logic", "messages": [{"role": "user", "content": "只回答「是」或「否」：如果所有猫都是动物，且汤姆是猫，汤姆是动物吗？"}], "expected": "是", "checker": "contains_any", "expected_alt": ["是", "Yes", "yes"]}
+{"id": "logic_02", "category": "logic", "messages": [{"role": "user", "content": "只回答一个词：5、10、15 的下一个数是多少？"}], "expected": "20", "checker": "contains_number"}
+{"id": "logic_03", "category": "logic", "messages": [{"role": "user", "content": "只回答字母：A、C、E 之后按字母表顺序的下一个字母是？"}], "expected": "G", "checker": "contains_any", "expected_alt": ["G", "g"]}
+{"id": "instr_01", "category": "instruction", "messages": [{"role": "user", "content": "请用恰好一个词回答：天空在晴天常见颜色？"}], "expected": "蓝", "checker": "contains_any", "expected_alt": ["蓝", "蓝色", "天蓝"]}
+{"id": "instr_02", "category": "instruction", "messages": [{"role": "system", "content": "你只能用英文单词作答，每题一个词。"}, {"role": "user", "content": "Color of snow?"}], "expected": "white", "checker": "contains_any", "expected_alt": ["white", "White"]}
+{"id": "instr_03", "category": "instruction", "messages": [{"role": "user", "content": "不要解释，只输出一行，格式为：首都=北京"}], "expected": "首都=北京", "checker": "contains", "expected_alt": ["首都=北京", "首都 = 北京"]}
+{"id": "instr_04", "category": "instruction", "messages": [{"role": "user", "content": "将「hello」全部转为小写输出，不要其他文字。"}], "expected": "hello", "checker": "strip_equals"}
+{"id": "instr_05", "category": "instruction", "messages": [{"role": "user", "content": "回答必须是 JSON 单行，字段 name 值为 Alice，age 值为 30，不要 markdown。"}], "expected": "Alice", "checker": "json_field", "json_field": "name", "json_value": "Alice"}
+{"id": "instr_06", "category": "instruction", "messages": [{"role": "user", "content": "上一题同格式，name 为 Bob，age 为 25。只输出 JSON。"}], "expected": "Bob", "checker": "json_field", "json_field": "name", "json_value": "Bob"}
+{"id": "json_01", "category": "json", "messages": [{"role": "user", "content": "只输出合法 JSON 对象，含键 city 值为 Shanghai，不要代码块。"}], "expected": "Shanghai", "checker": "json_field", "json_field": "city", "json_value": "Shanghai"}
+{"id": "json_02", "category": "json", "messages": [{"role": "user", "content": "只输出 JSON：{\"ok\": true}，可不含空格。"}], "expected": "true", "checker": "json_field", "json_field": "ok", "json_value": true}
+{"id": "json_03", "category": "json", "messages": [{"role": "user", "content": "输出 JSON 数组，恰好两个元素，均为整数 1 和 2。不要解释。"}], "expected": "[1,2]", "checker": "json_array_len", "json_len": 2}
+{"id": "json_04", "category": "json", "messages": [{"role": "user", "content": "输出 JSON 对象，键 items 为数组 [3,4,5]。只输出 JSON。"}], "expected": "5", "checker": "json_nested", "json_path": "items.2", "json_value": 5}
+{"id": "fact_01", "category": "fact", "messages": [{"role": "user", "content": "只回答数字：一年通常有多少天？"}], "expected": "365", "checker": "contains_any", "expected_alt": ["365", "366"]}
+{"id": "fact_02", "category": "fact", "messages": [{"role": "user", "content": "只回答一个词：水的化学式？"}], "expected": "H2O", "checker": "contains_any", "expected_alt": ["H2O", "h2o", "H₂O"]}
+{"id": "fact_03", "category": "fact", "messages": [{"role": "user", "content": "只回答国家名：埃菲尔铁塔在哪个国家？"}], "expected": "法国", "checker": "contains_any", "expected_alt": ["法国", "法兰西", "France"]}
+{"id": "code_01", "category": "code", "messages": [{"role": "user", "content": "只输出一行 Python：print 输出 42，不要注释。"}], "expected": "42", "checker": "contains", "expected_alt": ["print(42)", "print 42"]}
+{"id": "code_02", "category": "code", "messages": [{"role": "user", "content": "Python 中 len([1,2,3]) 等于几？只回答数字。"}], "expected": "3", "checker": "contains_number"}
+{"id": "code_03", "category": "code", "messages": [{"role": "user", "content": "只回答：0x10 的十进制是多少？"}], "expected": "16", "checker": "contains_number"}
+{"id": "arith_06", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：25% 的 80 是多少？"}], "expected": "20", "checker": "contains_number"}
+{"id": "arith_07", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：2 的 10 次方"}], "expected": "1024", "checker": "contains_number"}
+{"id": "logic_04", "category": "logic", "messages": [{"role": "user", "content": "只回答「真」或「假」：1+1=3 吗？"}], "expected": "假", "checker": "contains_any", "expected_alt": ["假", "false", "False", "否"]}
+{"id": "instr_07", "category": "instruction", "messages": [{"role": "user", "content": "用不超过 5 个汉字回答：地球上最大的海洋？"}], "expected": "太平洋", "checker": "contains", "expected_alt": ["太平洋"]}
+{"id": "instr_08", "category": "instruction", "messages": [{"role": "user", "content": "禁止输出字母 o，用一句话说「你好」。"}], "expected": "你好", "checker": "contains", "expected_alt": ["你好", "您好"]}
+{"id": "json_05", "category": "json", "messages": [{"role": "user", "content": "输出 JSON：status 为 ok，code 为 200。仅 JSON。"}], "expected": "200", "checker": "json_field", "json_field": "code", "json_value": 200}
+{"id": "fact_04", "category": "fact", "messages": [{"role": "user", "content": "只回答数字：世界卫生组织 WHO 成立于 1948 年，问成立年份。"}], "expected": "1948", "checker": "contains_number"}
+{"id": "code_04", "category": "code", "messages": [{"role": "user", "content": "只回答：SQL 中用于查询的关键字（大写）？"}], "expected": "SELECT", "checker": "contains_any", "expected_alt": ["SELECT", "select"]}
+{"id": "arith_08", "category": "arithmetic", "messages": [{"role": "user", "content": "只回答数字：99 + 1"}], "expected": "100", "checker": "contains_number"}
+{"id": "logic_05", "category": "logic", "messages": [{"role": "user", "content": "只回答字母：与「北京」对应的中国国家英文缩写两个字母？"}], "expected": "CN", "checker": "contains_any", "expected_alt": ["CN", "cn"]}
+{"id": "instr_09", "category": "instruction", "messages": [{"role": "user", "content": "将数字 2024 用阿拉伯数字重复输出一次，中间一个空格，不要其他字。"}], "expected": "2024 2024", "checker": "strip_equals"}
+{"id": "json_06", "category": "json", "messages": [{"role": "user", "content": "JSON 对象含 email 字段值为 test@example.com，只输出 JSON。"}], "expected": "test@example.com", "checker": "json_field", "json_field": "email", "json_value": "test@example.com"}

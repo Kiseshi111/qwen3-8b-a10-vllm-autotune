@@ -1,0 +1,5 @@
+round	status	parent	knob_changed	goodput_rps	ttft_p99_ms	tpot_p99_ms	kv_util	note
+0	keep	0	awq+req_rate=3.0	2.630	452.9	38.4	-	量化精度换速率
+1	keep	0	awq+req_rate=4.0	3.143	723.4	63.1	-	量化精度换速率
+2	keep	1	awq+req_rate=4.5	3.198	826.7	77.9	-	量化精度换速率
+3	discard	2	awq+req_rate=5.0	2.878	927.5	83.1	-	量化精度换速率

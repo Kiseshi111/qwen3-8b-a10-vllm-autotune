@@ -1,0 +1,3 @@
+label	backend	dataset	n	correct	score	avg_thpt_tok_s	output_dir	note
+bf16_gsm8k50	BF16	gsm8k	50	48	0.960	28.67	outputs/20261223_140001	evalscope 1.16.0 limit50 seed42 openai_api
+awq_gsm8k50	AWQ	gsm8k	50	48	0.960	64.18	outputs/20261223_141253	evalscope 1.16.0 limit50 seed42 openai_api

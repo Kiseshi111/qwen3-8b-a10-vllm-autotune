@@ -1,0 +1,6 @@
+round	status	parent	knob_changed	goodput_rps	ttft_p99_ms	tpot_p99_ms	kv_util	note
+11	keep	0	req_rate=1.0	0.908	362.2	48.7	-	SLA边界扫描
+12	keep	0	req_rate=1.5	1.295	451.2	53.9	-	SLA边界扫描
+14	keep	0	req_rate=2.0	1.641	489.1	60.9	-	SLA边界扫描
+15	discard	0	req_rate=3.0	1.060	4346.4	86.4	-	SLA边界扫描
+17	keep	0	req_rate=2.5	1.942	640.2	69.4	-	SLA边界扫描

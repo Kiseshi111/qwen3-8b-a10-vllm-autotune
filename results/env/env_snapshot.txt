@@ -1,0 +1,59 @@
+=== TIME ===
+2026-12-23T01:21:02Z
+=== GPU ===
+Wed Dec 23 09:21:02 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A10                     Off |   00000000:00:07.0 Off |                    0 |
+|  0%   32C    P8             22W /  150W |       0MiB /  23028MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+	[4mGPU0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	0-7	0		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+=== CPU ===
+8
+NUMA 节点：                         1
+NUMA 节点0 CPU：                    0-7
+=== MEMORY & SHM ===
+               total        used        free      shared  buff/cache   available
+内存：         28           0           8           0          18          27
+交换：          0           0           0
+文件系统                                                                              大小  已用  可用 已用% 挂载点
+tmpfs                                                                                  16G     0   16G    0% /dev/shm
+# /mnt/workspace: 魔搭共享 NAS（实例挂载点已脱敏）
+filesystem-mnt-workspace-redacted  1.0P  9.5T 1015T    1% /mnt/workspace
+ulimit -l: unlimited
+=== PYTHON & TORCH & VLLM ===
+python: 3.12.13 (main, Aug 20 2026, 17:28:00) [GCC 11.4.0]
+torch: 2.13.0+cu130
+vllm: 0.27.1
+modelscope: 1.40.3
+cuda_available: True
+device_name: NVIDIA A10
+vram_gb: 22.3
+compute_capability: 8.6
+=== VLLM V1 CPU CHECK ===
+OK: CPU cores (8) >= 3.
